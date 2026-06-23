@@ -1,0 +1,4 @@
+interface:
+  display_name: "Keysight AI Control"
+  short_description: "Run Keysight AWG/MSO lab workflows."
+  default_prompt: "Use $keysight-ai-control to run or modify Keysight AWG/MSO automation workflows."

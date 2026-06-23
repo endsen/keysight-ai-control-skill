@@ -1,0 +1,44 @@
+[paths]
+awg_project = "ai-awg-control"
+mso_project = "ai-mso-control"
+
+[instrument]
+awg_resource = "TCPIP0::192.168.31.197::inst0::INSTR"
+awg_host = "192.168.31.197"
+awg_port = 5025
+mso_host = "192.168.31.196"
+mso_port = 5025
+awg_dry_run = false
+mso_dry_run = false
+
+[awg]
+channel = 1
+channels = [1]
+waveform = "SIN"
+amplitude_vpp = 1.0
+offset_v = 0.0
+settle_time_s = 0.2
+
+[sweep]
+start_hz = 1000
+stop_hz = 100000
+points = 5
+mode = "linear"
+summary_csv = "data/sweep_summary.csv"
+waveform_dir = "data/waveforms"
+plot_width = 80
+plot_height = 20
+
+[mso]
+channel = 3
+channels = [3]
+waveform_points = 1000
+captures_per_frequency = 1
+
+[safety]
+min_frequency_hz = 1
+max_frequency_hz = 1000000
+min_amplitude_vpp = 0.0
+max_amplitude_vpp = 5.0
+min_offset_v = -2.5
+max_offset_v = 2.5

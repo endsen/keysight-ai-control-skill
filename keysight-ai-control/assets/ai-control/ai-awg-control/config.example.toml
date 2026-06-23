@@ -1,0 +1,22 @@
+[instrument]
+awg_resource = "TCPIP0::192.168.1.50::inst0::INSTR"
+channel = 1
+
+[sweep]
+start_hz = 1000
+stop_hz = 10000
+points = 10
+mode = "linear"
+amplitude_vpp = 1.0
+offset_v = 0.0
+settle_time_s = 0.1
+output_csv = "data/sweep.csv"
+
+[safety]
+min_frequency_hz = 1
+max_frequency_hz = 1000000
+min_amplitude_vpp = 0.0
+max_amplitude_vpp = 5.0
+min_offset_v = -2.5
+max_offset_v = 2.5
+

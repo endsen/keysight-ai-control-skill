@@ -1,0 +1,17 @@
+[instrument]
+scope_resource = "TCPIP0::192.168.31.195::inst0::INSTR"
+scope_host = "192.168.31.195"
+socket_port = 5025
+channel = 1
+
+[read]
+measurements = ["vpp", "frequency"]
+samples = 1
+interval_s = 0.1
+output_csv = "data/measurements.csv"
+
+[waveform]
+captures = 1
+capture_interval_s = 0.0
+points = 2000
+output_csv = "data/waveform.csv"

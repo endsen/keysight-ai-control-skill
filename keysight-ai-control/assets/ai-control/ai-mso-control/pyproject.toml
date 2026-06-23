@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ai-mso-control"
+version = "0.1.0"
+description = "LAN data reading tools for Keysight MSO9404A oscilloscopes."
+requires-python = ">=3.11"
+dependencies = [
+  "pyvisa>=1.14",
+]
+
+[project.scripts]
+mso-read = "ai_mso_contral.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
