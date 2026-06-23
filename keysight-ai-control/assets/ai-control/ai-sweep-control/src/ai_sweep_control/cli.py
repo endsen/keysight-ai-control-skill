@@ -32,6 +32,7 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument("--settle-time-s", type=float)
     parser.add_argument("--waveform-points", type=int)
     parser.add_argument("--captures-per-frequency", type=int)
+    parser.add_argument("--mso-capture-delay-s", type=float)
     parser.add_argument("--summary-csv", type=Path)
     parser.add_argument("--waveform-dir", type=Path)
     parser.add_argument("--plot-width", type=int)
@@ -56,6 +57,7 @@ def overrides_from_args(args: argparse.Namespace) -> dict[str, Any]:
         "settle_time_s",
         "waveform_points",
         "captures_per_frequency",
+        "mso_capture_delay_s",
         "summary_csv",
         "waveform_dir",
         "plot_width",

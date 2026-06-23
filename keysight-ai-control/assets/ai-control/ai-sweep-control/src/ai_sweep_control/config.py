@@ -32,6 +32,7 @@ class AppConfig:
     mode: str
     waveform_points: int
     captures_per_frequency: int
+    mso_capture_delay_s: float
     summary_csv: Path
     waveform_dir: Path
     plot_width: int
@@ -97,6 +98,7 @@ def make_config(path: Path | None, overrides: dict[str, Any] | None = None) -> A
         mode=str(get(sweep, "mode", "linear")),
         waveform_points=int(get(mso, "waveform_points", 1000)),
         captures_per_frequency=int(get(mso, "captures_per_frequency", 1)),
+        mso_capture_delay_s=float(get(mso, "capture_delay_s", 0.1, "mso_capture_delay_s")),
         summary_csv=Path(str(get(sweep, "summary_csv", "data/sweep_summary.csv"))),
         waveform_dir=Path(str(get(sweep, "waveform_dir", "data/waveforms"))),
         plot_width=int(get(sweep, "plot_width", 80)),

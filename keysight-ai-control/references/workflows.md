@@ -49,6 +49,7 @@ env PYTHONPATH=src python3 -m ai_sweep_control \
   --amplitude-vpp 1.0 \
   --offset-v 0.0 \
   --settle-time-s 0.2 \
+  --mso-capture-delay-s 0.1 \
   --waveform-points 500 \
   --summary-csv data/dual_full_summary.csv \
   --waveform-dir data/dual_full_waveforms

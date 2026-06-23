@@ -106,6 +106,8 @@ def run_coordinated_sweep(config: AppConfig) -> list[SweepResult]:
                     max_voltage_v=max(voltages),
                 )
                 results.append(result)
+                if config.mso_capture_delay_s > 0:
+                    time.sleep(config.mso_capture_delay_s)
             write_summary(config.summary_csv, results)
     finally:
         for channel in config.awg_channels:
